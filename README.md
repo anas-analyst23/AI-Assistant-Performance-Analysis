@@ -85,15 +85,28 @@ The analysis identifies patterns and relationships in the data. It does not esta
 
 User ratings are available for 901 conversations; 99 records have no submitted rating. Missing ratings were not treated as zero.
 
+## Workbook Structure
+
+The Excel workbook is organised into six worksheets:
+
+| Worksheet | Purpose |
+|---|---|
+| `Raw Data` | Contains the simulated conversation-level dataset |
+| `Data_Dictionary` | Defines dataset fields, data types, examples, and notes |
+| `Metric_Guide` | Documents KPI definitions, formulas, and calculation rules |
+| `Analysis` | Presents summary metrics, category-level analysis, and outcome comparisons |
+| `Pivot_Analysis` | Contains PivotTables used for interactive analysis |
+| `Dashboard` | Presents key performance indicators and interactive charts |
+
 ## Dashboard Preview
 
 ![AI Assistant Performance Dashboard](images/dashboard.png)
 
-## Project Structure
+## Repository Contents
 
 - `README.md` — Project overview, findings, and recommendations
-- `AI_Assistant_Performance_Analysis.xlsx` — Excel analysis workbook (to be added)
-- `images/` — Dashboard and analysis screenshots (to be added)
+- `AI_Assistant_Performance_Analysis.xlsx` — Interactive Excel workbook
+- `images/` — Dashboard and supporting analysis screenshots
 - `report/` — Detailed project case study (to be added)
 
 ## Conclusion
