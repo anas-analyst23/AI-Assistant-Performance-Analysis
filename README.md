@@ -121,7 +121,7 @@ The Excel workbook is organised into six worksheets:
 - `README.md` — Project overview, findings, and recommendations
 - `AI_Assistant_Performance_Analysis.xlsx` — Interactive Excel workbook
 - `images/` — Dashboard and supporting analysis screenshots
-- `report/` — Detailed project case study (to be added)
+- `report/` — Detailed project case study
 
 ## Detailed Project Report
 
