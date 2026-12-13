@@ -102,6 +102,20 @@ The Excel workbook is organised into six worksheets:
 
 ![AI Assistant Performance Dashboard](images/dashboard.png)
 
+## Supporting Analysis
+
+### Category-wise Performance
+
+![Category Analysis](images/category_analysis.png)
+
+### Response Time Analysis
+
+![Response Time Analysis](images/response_time_analysis.png)
+
+### Task Completion and Response Status
+
+![Task Completion Analysis](images/task_completion_analysis.png)
+
 ## Repository Contents
 
 - `README.md` — Project overview, findings, and recommendations
