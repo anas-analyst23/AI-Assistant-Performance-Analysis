@@ -123,6 +123,12 @@ The Excel workbook is organised into six worksheets:
 - `images/` — Dashboard and supporting analysis screenshots
 - `report/` — Detailed project case study (to be added)
 
+## Detailed Project Report
+
+For a detailed explanation of the business questions, analytical approach, findings, recommendations and limitations, see the full project case study.
+
+[View the Detailed Project Case Study (PDF)](report/AI_Assistant_Performance_Case_Study.pdf)
+
 ## Conclusion
 
 This analysis demonstrates how conversation-level data can be used to evaluate AI assistant performance from multiple perspectives. Looking beyond response success to task completion, user ratings, response time, and escalations provides a more rounded view of performance and helps identify areas for further investigation.
