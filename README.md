@@ -85,9 +85,16 @@ The analysis identifies patterns and relationships in the data. It does not esta
 
 User ratings are available for 901 conversations; 99 records have no submitted rating. Missing ratings were not treated as zero.
 
+## Dashboard Preview
+
+![AI Assistant Performance Dashboard](images/dashboard.png)
+
 ## Project Structure
 
-The repository will contain the Excel workbook, dashboard screenshots, and project documentation as these files are added.
+- `README.md` — Project overview, findings, and recommendations
+- `AI_Assistant_Performance_Analysis.xlsx` — Excel analysis workbook (to be added)
+- `images/` — Dashboard and analysis screenshots (to be added)
+- `report/` — Detailed project case study (to be added)
 
 ## Conclusion
 
